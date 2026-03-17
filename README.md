@@ -2,6 +2,16 @@
 
 A [Paperclip MC](https://github.com/paperclipai/paperclip) plugin that integrates the [agency-agents](https://github.com/msitarzewski/agency-agents) persona library — 141+ curated AI agent personas across 12 categories.
 
+> Give your AI agents a soul. One click to sync 141 expert personas — from Sales Strategists to Brand Guardians — and assign them to any Paperclip agent instantly.
+
+### Assign personas to your agents in seconds
+
+![Agent Assignments — select an agent, pick a persona, done. Your BD Coordinator just became an Outbound Strategist.](docs/agent-assignments.png)
+
+### Browse 141+ personas across 13 categories
+
+![Persona Marketplace — search, filter by category, and preview each persona's vibe and expertise before assigning.](docs/persona-marketplace.png)
+
 ## Features
 
 - **GitHub Sync** — one-click import of all persona `.md` files from the agency-agents repo
